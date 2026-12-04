@@ -1,0 +1,13 @@
+{
+ "command": "python3 -m cain_products selftest verify",
+ "result": "4 checks pass",
+ "checks": [
+  "valid_passes",
+  "wrong_keys_fail",
+  "wrong_tenant_fails",
+  "tamper_named"
+ ],
+ "example_command": "python3 -m cain_products run verify --input example/input.json",
+ "example_result": "see output.json",
+ "evidence_class": "MEASURED_LOCAL_SOURCE_WITHHELD"
+}
